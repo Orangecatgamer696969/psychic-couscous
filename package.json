@@ -1,0 +1,45 @@
+{
+  "name": "lua-obfuscation-suite",
+  "version": "1.0.0",
+  "description": "Complete JavaScript suite for Lua code obfuscation, analysis, scanning, and deobfuscation with GROQ AI integration",
+  "main": "advanced_obf_handler.js",
+  "scripts": {
+    "obfuscate": "node obfuscate.js",
+    "scan": "node lua_code_scanner.js",
+    "deobfuscate": "node lua_deobfuscator.js",
+    "guide": "node GUIDE.js",
+    "example": "node example.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "lua",
+    "obfuscation",
+    "deobfuscation",
+    "wynfuscate",
+    "instanttp",
+    "code-protection",
+    "encryption",
+    "xor",
+    "groq",
+    "ai",
+    "code-analysis",
+    "security"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "groq-sdk": "^0.4.1"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "your-repo-url"
+  },
+  "bugs": {
+    "url": "your-repo-url/issues"
+  },
+  "homepage": "your-repo-url#readme"
+}
